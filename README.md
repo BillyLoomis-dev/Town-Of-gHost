@@ -14,7 +14,7 @@ It brings the ranked-mode settings into private lobbies — a task time limit fo
 
 ## Download
 
-Get them from the **[Releases](../../releases)** page:
+Get them from the **[Releases](../../releases)** page. The current release is made for **Among Us 2026.12.1** (Steam); the zip includes BepInEx 6.0.0-be.793.
 
 | File | What it is |
 |---|---|
